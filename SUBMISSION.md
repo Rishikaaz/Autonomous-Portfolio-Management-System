@@ -1,8 +1,8 @@
 **Submission Header:** Problem 5 – Autonomous Portfolio Management System  
-**Candidate Name:** [Your Full Name]  
-**Institution & Roll Identifier:** [VIT | Your Roll Number]  
+**Candidate Name:** Rishika Patel  
+**Institution & Roll Identifier:** VIT Bhopal | 23BCY10241  
 **GitHub Repository Link:** https://github.com/Rishikaaz/Autonomous-Portfolio-Management-System  
-**Target Commit Hash:** [Run `git rev-parse HEAD` after final commit]
+**Target Commit Hash:** Frozen `main` SHA upon PR merge (`git rev-parse HEAD`)
 
 ---
 
